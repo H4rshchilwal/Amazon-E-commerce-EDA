@@ -121,5 +121,5 @@ This project is open-source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-username)
+- GitHub: [H4rshchilwal](https://github.com/h4rshchilwal)
+- LinkedIn: [Harsh Chilwal](https://www.linkedin.com/in/harsh-chilwal-677a5b176/)
